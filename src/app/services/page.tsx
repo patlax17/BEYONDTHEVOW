@@ -4,17 +4,17 @@ import PageHeader from "@/components/PageHeader";
 
 export const metadata: Metadata = {
     title: "Services + Packages | Beyond the Vow",
-    description: "Luxury wedding coordination packages from Beyond the Vow. Day-Of Coordination from $800, Month-Of Coordination from $1,500, and All-Inclusive Management from $3,000. Built-in beauty support and content creation included.",
+    description: "Luxury wedding coordination packages from Beyond the Vow. Day-Of Coordination from $1,200, Month-Of Coordination from $1,600, and All-Inclusive Management from $3,000. Built-in beauty support and content creation included.",
     openGraph: {
         title: "Services + Packages — Beyond the Vow",
-        description: "Luxury wedding coordination packages starting from $800. Day-Of, Month-Of, and All-Inclusive Management options with built-in bridal beauty.",
+        description: "Luxury wedding coordination packages starting from $1,200. Day-Of, Month-Of, and All-Inclusive Management options with built-in bridal beauty.",
         url: "https://beyondthevow.vercel.app/services",
         images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Beyond the Vow — Services & Packages" }],
     },
     twitter: {
         card: "summary_large_image",
         title: "Services + Packages — Beyond the Vow",
-        description: "Luxury wedding coordination packages starting from $800.",
+        description: "Luxury wedding coordination packages starting from $1,200.",
         images: ["/og-image.png"],
     },
 };
@@ -25,7 +25,7 @@ const packages = [
         tier: "The Signature",
         subtitle: "Day-Of Coordination",
         tagline: "For the couple who planned everything but wants a flawless execution.",
-        price: "From $800 to $1,000",
+        price: "From $1,200 to $1,500",
         accent: false,
         features: [
             "Final timeline creation",
@@ -47,7 +47,7 @@ const packages = [
         tier: "The Luxe",
         subtitle: "Month-Of Coordination",
         tagline: "For the couple who wants guidance + hands-on support leading up to the big day.",
-        price: "From $1,500 to $1,800",
+        price: "From $1,600 to $2,000",
         accent: true,
         features: [
             "Everything in The Signature, PLUS:",
